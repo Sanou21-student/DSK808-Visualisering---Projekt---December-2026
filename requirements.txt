@@ -1,0 +1,10 @@
+# Same versions as the course requirements.txt (DSK808 labs), only the packages this project uses
+pandas==3.0.3
+numpy==2.5.1
+dash==4.4.0
+dash-bootstrap-components==2.0.4
+plotly==6.9.0
+pyarrow==25.0.0
+
+# Only for check_colours.py (optional colour-blindness check, not needed to run the app)
+colorspacious==1.1.2
