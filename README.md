@@ -1,6 +1,6 @@
 # Immigration in Danish municipalities, 2007–2025
 
-DSK808 Visualization, Group 3: Ana Lazar, Salma Ibrahim Ahmed Nour, Zorka Anna Sipos
+DSK808 Visualization: Ana Lazar, Salma Ibrahim Ahmed Nour, Zorka Anna Sipos
 
 - An interactive dashboard for people who plan for their municipality.
 - Main question: how many people move to a municipality from abroad, how does this change over time,
